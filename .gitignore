@@ -1,0 +1,5 @@
+﻿# STM32CubeIDE derleme ciktilari
+Debug/
+Release/
+*.launch
+.metadata/
